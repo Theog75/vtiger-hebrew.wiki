@@ -1,6 +1,6 @@
 This is my own vtiger translation in hebrew, use it at your own risk and responsibility - it "works on my machine" :)
 
-Usage:
+# Usage:
 copy the repository files to the languages directory so it will look like:
 
 languages/he_il
